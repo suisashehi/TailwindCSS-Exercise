@@ -31,7 +31,7 @@
         <tr>
           <td class="p-3">3</td>
           <td class="p-3 flex items-center gap-3">
-            <img src="{photo1}" class="w-8 h-8 rounded-full">
+            <img src={photo1} class="w-8 h-8 rounded-full object-cover object-center">
             Sofia Martinez
           </td>
           <td class="p-3">Administrator</td>
@@ -44,7 +44,7 @@
         <tr>
           <td class="p-3">7</td>
           <td class="p-3 flex items-center gap-3">
-            <img src="{photo2}" class="w-8 h-8 rounded-full">
+            <img src={photo2} class="w-8 h-8 rounded-full object-cover object-center">
             Grace Johnson
           </td>
           <td class="p-3">Author</td>
@@ -57,7 +57,7 @@
         <tr>
           <td class="p-3">12</td>
           <td class="p-3 flex items-center gap-3">
-            <img src="{photo3}" class="w-8 h-8 rounded-full">
+            <img src={photo3} class="w-8 h-8 rounded-full object-cover object-center">
             Noah Schneider
           </td>
           <td class="p-3">Editor</td>
@@ -70,7 +70,7 @@
         <tr>
           <td class="p-3">66</td>
           <td class="p-3 flex items-center gap-3">
-            <img src="{photo4}" class="w-8 h-8 rounded-full">
+            <img src={photo4} class="w-8 h-8 rounded-full object-cover object-center">
             Emma Rossi
           </td>
           <td class="p-3">Administrator</td>
