@@ -1,4 +1,5 @@
 <script>
+  import photo1 from '$lib/assets/photo1.jpg';
 </script>
 
 <div class="max-w-5xl mx-auto mt-5">
@@ -25,11 +26,18 @@
       <tbody class="text-sm divide-y divide-gray-200">
         <tr>
           <td class="p-3">3</td>
-          <td class="p-3">User Name</td>
+
+          <td class="p-3 flex items-center gap-3">
+            <img src="{photo1}" class="w-8 h-8 rounded-full">
+            Sofia Martinez
+          </td>
+
           <td class="p-3">Administrator</td>
           <td class="p-3">Sep 28, 2022</td>
           <td class="p-3">
-            <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-10">Active</span>
+            <span class="bg-green-100 text-green-700 px-2 py-1 rounded-full text-10">
+              Active
+            </span>
           </td>
         </tr>
       </tbody>
